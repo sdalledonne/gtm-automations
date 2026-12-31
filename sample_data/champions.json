@@ -1,0 +1,13 @@
+{
+  "crm_domains": ["bluefield.example"],
+  "people": [
+    {"name": "Ada Sample", "old_company": "Acorn Demo", "moved_on": "2026-10-12",
+     "new_company": {"name": "Bluefield Demo", "domain": "bluefield.example", "industry": "software", "employees": 300}},
+    {"name": "Ben Sample", "old_company": "Cedar Demo", "moved_on": "2026-11-03",
+     "new_company": {"name": "Harbor Demo", "domain": "harbor.example", "industry": "logistics", "employees": 120}},
+    {"name": "Cleo Sample", "old_company": "Delta Demo Inc", "moved_on": "2026-11-20",
+     "new_company": {"name": "Delta Demo", "domain": "delta.example", "industry": "software", "employees": 900}},
+    {"name": "Dev Sample", "old_company": "Elm Demo", "moved_on": "2026-09-01",
+     "new_company": {"name": "Talent Demo", "domain": "talent.example", "industry": "recruiting", "employees": 80}}
+  ]
+}

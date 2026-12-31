@@ -1,0 +1,10 @@
+{
+  "already_blocked": ["oldcustomer.example"],
+  "accounts": [
+    {"name": "Northwind Demo", "stage": "customer", "website": "https://www.northwind.example/about"},
+    {"name": "Old Customer Demo", "stage": "customer", "website": "oldcustomer.example"},
+    {"name": "Prospect Demo", "stage": "prospect", "website": "prospect.example"},
+    {"name": "Pipeline Demo", "stage": "open_opportunity", "website": "sales@pipeline.example"},
+    {"name": "No Website Demo", "stage": "open_opportunity", "website": ""}
+  ]
+}
