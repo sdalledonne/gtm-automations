@@ -1,0 +1,10 @@
+email,first_name,region,current_tool,status,verification,linkedin_url
+ana@alpha.example,Ana,emea,ToolA,no_reply,valid,
+ana@alpha.example,Ana,emea,ToolA,out_of_office,valid,
+bo@beta.example,Bo,namer,,no_reply,catchall,https://linkedin.example/bo
+cy@gamma.example,Cy,namer,ToolA,no_reply,unknown,
+di@delta.example,Di,emea,,replied,valid,
+di@delta.example,Di,emea,,no_reply,valid,
+ed@epsilon.example,Ed,emea,,unsubscribed,valid,
+fi@customer.example,Fi,namer,,no_reply,valid,
+gu@zeta.example,,emea,,no_reply,valid,

@@ -1,0 +1,8 @@
+Hi {{firstName}},
+
+I noticed {{companyName}} is hiring in operations. Teams at that stage often lose time on manual reporting.
+
+Would it help if I sent a short example?
+
+Best,
+Sam

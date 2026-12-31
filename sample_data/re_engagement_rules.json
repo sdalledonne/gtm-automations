@@ -1,0 +1,9 @@
+{
+  "blocked_domains": ["customer.example"],
+  "owners": {
+    "ToolA/emea": "rep_1",
+    "ToolA/namer": "rep_2",
+    "none/emea": "rep_3",
+    "none/namer": "rep_4"
+  }
+}
